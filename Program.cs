@@ -66,7 +66,13 @@ namespace Rectangles
 
         }
 
-        public 
+        public double Length
+        {
+            get
+            {
+                return _length;                                                                                                                                
+            }
+        }
 
 
 
